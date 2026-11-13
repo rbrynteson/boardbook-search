@@ -1,0 +1,127 @@
+MDE / School Finance
+Division of School Finance
+ED - 02478-12
+400 NE Stinson Blvd Long-Term Facility Maintenance Ten-Year Expenditure Application (LTFM) - Fund 01 and Fund 06 Projects Only
+Minneapolis, MN 55413
+Instructions: Enter estimated, allowable LTFM expenditures (Fund 01 and/or Fund 06 only) under Minnesota Statutes 2025, section 123B.595, subd. 10. Enter by Uniform Financial and Accounting Reporting Standards (UFARS) finance code and by fiscal year in the cells provided.
+District Info. (REQUIRED) Enter Information District Info. (REQUIRED) Enter Information no data no data no data no data no data no data no data no data
+District Name: Robbinsdale Area Schools Date: 6/15/2026 no data no data no data no data no data no data no data no data kristen_hoheisel@rdale.org
+District Number: 0281 Email: no data no data no data no data no data no data no data no data
+District Contact Name: Kristen Hoheisel no data no data no data no data no data no data no data no data no data no data no data
+Contact Phone # 763-504-8037 no data no data no data no data no data no data no data no data no data no data no data
+Fiscal Year (FY) Ending June 30
+Expenditure Categories
+2026 (base year) 2027) 2028) 2029) 2030) 2031) 2032) 2033) 2034) 2035) 2036)
+Health and Safety - this section excludes project costs in Category 2 of $100,000 or more for which additional revenue is requested for Finance Codes 358, 363 and 366.
+no data no data no data no data no data no data no data no data no data no data no data
+Finance Code Category (1)
+2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035
+347
+Physical Hazards $118,700 $98,000 $100,000 $103,000 $106,090 $109,273 $112,551 $115,927 $119,405 $122,987 $126,677
+349
+Other Hazardous Materials $129,600 $98,000 $100,277 $103,285 $106,384 $109,575 $112,863 $116,249 $119,736 $123,328 $127,028
+352
+Environmental Health and Safety Management $206,400 $206,400 $212,592 $218,970 $225,539 $232,305 $239,274 $246,452 $253,846 $261,461 $269,305
+358 Asbestos Removal and Encapsulation $122,600 $98,000 $100,940 $103,968 $107,087 $110,300 $113,609 $117,017 $120,528 $124,143 $127,868
+363
+Fire Safety $473,335 $184,706 $108,941 $82,400 $101,252 $87,418 $90,041 $92,741 $95,524 $98,390 $101,342
+366 Indoor Air Quality
+$84,100 $1,005,334 $101,030 $175,000 $712,140 $398,613 $171,053 $175,000 $175,000 $175,000 $175,000
+Total Health and Safety Capital Projects - Category (1) $1,134,735 $1,690,440 $723,780 $786,623 $1,358,492 $1,047,484 $839,391 $863,386 $884,039 $905,309 $927,220
+all
+Health and Safety - Projects Costing $100,000 or more per Project/Site/Year - Additional Revenue no data no data no data no data no data no data no data no data no data no data no data
+Finance Code Category (2) 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035
+358
+Asbestos Removal and Encapsulation $0) $0) $0) $0 ) $0 ) $0 ) $0 ) $0 ) $0 ) $0 ) $0)
+363 Fire Safety $0) $0) $0) $0 ) $0 ) $0 ) $0 ) $0 ) $0 ) $0 ) $0)
+366 Indoor Air Quality
+$0) $0) $0) $0 ) $0 ) $0 ) $0 ) $0 ) $0 ) $0 ) $0)
+Total Health and Safety Capital Projects $100,000 or More - Category (2) $0) $0) $0) $0 ) $0 ) $0 ) $0 ) $0 ) $0 ) $0 ) $0)
+all
+Remodeling for Approved Voluntary Pre-K under Minnesota Statutes, section 124D.151
+no data no data no data no data no data no data no data
+Finance Code Category 3 (a)
+2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035
+Remodeling for prekindergarten (Pre-K) instruction approved by the
+355
+commissioner. $0 $0 $0 $0 $0 $0 $0 $0 $0 $0 $0
+no data Total Remodeling for Approved Voluntary Pre-K Projects - Category 3(a) $0 $0 $0 $0 $0 $0 $0 $0 $0 $0 $0
+Remodeling for Gender-Neutral Single-User Restrooms no data no data no data no data no data no data no data no data no data
+Finance/Course Codes Category 3 (b) LTFM REVENUE EFFECTIVE FY 2025 and Beyond
+2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035
+Finance Code 384 and
+Remodeling for gender-neutral single user restroom per site. $0 $0 $0 $0 $0 $0 $0 $0 $0 $0 $0
+Course Code 684 MUST
+USE BOTH
+Total Remodeling for Gender-Neutral Single User Projects - Category 3(b) $0 $0 $0 $0 $0 $0 $0 $0 $0 $0 $0
+Accessibility no data no data no data no data no data no data no data no data no data no data no data
+Finance Code Category (4)
+2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035
+367 Accessibility
+$0) $104,120) $164,470) $127,795 ) $554,148 ) $56,275 ) $57,964 ) $59,703 ) $61,494 ) $336,664 ) $65,239)
+no data Total Accessibility Projects - Category (4) $0) $104,120) $164,470) $127,795 ) $554,148 ) $56,275 ) $57,964 ) $59,703 ) $61,494 ) $336,664 ) $65,239)
+Deferred Capital Expenditures and Maintenance Projects no data no data no data no data no data no data no data no data no data no data no data
+Finance Code Category (5) 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035
+368
+Building Envelope $240,000 $973,216 $1,686,998 $625,188 $1,349,426 $2,191,677 $1,036,604 $243,771 $794,929 $313,618 $646,053
+369 Building Hardware and Equipment $640,696 $2,327,606 $2,837,889 $180,049 $2,765,552 $2,261,059 $468,543 $364,365 $746,986 $1,577,790 $782,864
+370
+Electrical $217,320 $1,057,663 $6,243,577 $3,494,176 $3,068,390 $1,326,553 $1,174,761 $537,989 $1,219,994 $1,317,628 $1,304,773
+379
+Interior Surfaces $458,925 $1,107,761 $2,843,898 $1,735,036 $4,405,053 $5,691,717 $3,422,409 $6,545,824 $3,533,968 $1,867,025 $2,571,543
+380
+Mechanical Systems $359,945 $4,538,344 $4,931,607 $6,237,750 $959,858 $4,884,742 $13,759,889 $1,724,820 $2,493,799 $809,809 $2,935,740
+381
+Plumbing $1,301,378 $1,077,593 $456,452 $1,681,332 $561,470 $2,722,256 $481,634 $237,007 $241,094 $441,103 $326,193
+382 Professional Services and Salary $275,000 $200,000 $206,000 $212,180 $218,545 $225,102 $231,855 $119,405 $122,988 $253,354 $260,955
+Roof Systems (normally below $100,000 unless the school chooses not to
+383
+receive additional revenue for $100K or more roofing project/site/year -
+pending 2025 Legislation) $1,094,532 $1,080,917 $277,500 $285,825 $467,485 $303,233 $312,329 $1,252,267 $1,612,823 $3,435,391 $1,406,115
+384 Site Projects $2,271,648 $707,558 $1,375,802 $1,955,854 $3,292,915 $1,275,989 $2,214,225 $838,955 $1,415,188 $1,090,294 $1,043,819
+Total Deferred Capital Expenditures and Maintenance Projects - Category (5) $6,859,444 $13,070,658 $20,859,723 $16,407,390 $17,088,694 $20,882,328 $23,102,249 $11,864,403 $12,181,768 $11,106,012 $11,278,055
+no data
+Deferred Capital Expenditures for Roofing Projects - Additional Revenue for $100,000 or more
+EFFECTIVE
+project/site/year no data no data no data no data no data no data no data no data no data no data
+FY 2027
+Finance Code 2025 2028 2029 2030 2031 2032 2033 2034 2035
+Category (6)
+383 Roofing Systems - Additional Revenue $1,039,713) $4,910,119 ) $4,284,835) $1,522,402) $0 ) $0 ) $0 ) $0)
+$0 $0 $1,039,713 $4,910,119 $4,284,835 $1,522,402 $0 $0 $0 $0 $0
+no data
+
+MDE / School Finance
+$7,994,179 $14,865,218 $22,787,686 $22,231,927 $23,286,169 $23,508,489 $23,999,604 $12,787,492 $13,127,301 $12,347,985 $12,270,514
+Total Annual 10-Year Plan Expenditures
+Fund Balance Section
+2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035
+FY 26 and 27 Revenue
+FY 28 Revenue Projection Ten-Year Spreadsheet
+Projection Model Revenue no data Fund 01
+no data Beginning Fund Balance 01-467-XX $451,184 $211,215 $87,435 $87,435 $87,435 $557,701 $1,042,075 $1,540,981 $2,054,853 $2,584,142 $3,129,310
+no data LTFM Fiscal Year Revenue - Levy $1,032,630 $3,072,355 $1,723,780 $1,775,493 $1,828,758 $1,883,621 $1,940,130 $1,998,333 $2,058,283 $2,120,032 $2,183,633
+no data LTFM Fiscal Year Revenue - AID if Applicable $0 $0 $0 $0 $0 $0 $0 $0 $0 $0 $0
+no data LTFM Fiscal Year Revenue Other $0 $0 $0 $0 $0 $0 $0 $0 $0 $0 $0
+no data
+LTFM Transfer IN from Fund 06 if applicable (see transfer guidance tab) $0 $0 $0 $0 $0 $0 $0 $0 $0 $0 $0
+LEVY Page 10, Line 422
+LTFM Deduction for applicable Cooperative/Intermediate Member District Levy $137,864 $123,780 $0 $0 $0 $0 $0 $0 $0 $0 $0
+no data LTFM Transfer OUT from Fund 01 if applicable (see transfer guidance tab) $0 $0 $0 $0 $0 $0 $0 $0 $0 $0 $0
+no data LTFM Transfer OUT if applicable - Special Legislation $0 $0 $0 $0 $0 $0 $0 $0 $0 $0 $0
+no data LTFM Estimated Fiscal Year Expenditures
+$1,134,735 $3,072,355 $1,723,780 $1,775,493 $1,358,492 $1,399,247 $1,441,224 $1,484,461 $1,528,995 $1,574,865 $1,622,110
+$211,215 $87,435 $87,435 $87,435 $557,701 $1,042,075 $1,540,981 $2,054,853 $2,584,142 $3,129,310 $3,690,832
+Ending Fiscal Year Fund Balance 01-467-XX
+2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035
+no data Fund 06
+no data Beginning Fund Balance 06-467-XX $21,550,535) $15,558,591) $4,065,728) $13,001,822 ) $35,545,388 ) $13,617,711 ) $34,508,469 ) $11,950,089 ) $647,059 ) $48,753 ) $275,632)
+no data LTFM Fiscal Year Bonded Revenue $0) $0) $30,000,000) $43,000,000 ) $0 ) $43,000,000 ) $0 ) $0 ) $11,000,000 ) $11,000,000 ) $10,500,000)
+no data LTFM Fiscal Year Revenue Other $867,500) $300,000) $0) $0 ) $0 ) $0 ) $0 ) $0 ) $0 ) $0 ) $0)
+no data LTFM Transfer IN from Fund 01 if applicable (see transfer guidance tab) $0) $0) $0) $0 ) $0 ) $0 ) $0 ) $0 ) $0 ) $0 ) $0)
+no data LTFM Transfer OUT from Fund 06 if applicable (see transfer guidance tab) $0) $0) $0) $0 ) $0 ) $0 ) $0 ) $0 ) $0 ) $0 ) $0)
+no data Other Transfers $0) $0) $0) $0 ) $0 ) $0 ) $0 ) $0 ) $0 ) $0 ) $0)
+no data LTFM Estimated Fiscal Year Expenditures $6,859,444) $11,792,863) $21,063,906) $20,456,434 ) $21,927,677 ) $22,109,242 ) $22,558,380 ) $11,303,031 ) $11,598,306 ) $10,773,120 ) $10,648,404)
+$15,558,591) $4,065,728 ) $13,001,822) $35,545,388) $13,617,711) $34,508,469) $11,950,089) $647,059 ) $48,753 ) $275,632 ) $127,229)
+Ending Fiscal Year Fund Balance 06-467-XX
+End of worksheet

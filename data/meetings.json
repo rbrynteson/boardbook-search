@@ -2,9 +2,88 @@
   "orgId": "964",
   "orgName": "Robbinsdale Area Schools (ISD 281)",
   "baseUrl": "https://meetings.boardbook.org",
-  "generatedAt": "2026-11-06T20:16:33.046Z",
+  "generatedAt": "2026-11-13T20:32:39.917Z",
   "attachmentsSinceDate": "2023-01-01",
   "meetings": [
+    {
+      "meetingId": "777798",
+      "title": "November 19, 2026 at 5:00 PM - Policy",
+      "name": "Policy",
+      "date": "2026-11-19",
+      "time": "5:00 PM",
+      "meetingType": "Special",
+      "cancelled": false,
+      "notes": "",
+      "location": "Education Service Center at FAIR Crystal, 3915 Adair Avenue North, Room B230, Crystal, Minnesota 55422",
+      "body": "board",
+      "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/964?meeting=777798",
+      "minutesUrl": null,
+      "packetUrl": "https://meetings.boardbook.org/Public/DownloadAgenda/964?meeting=777798",
+      "items": [
+        {
+          "itemId": "19116214",
+          "parentId": "0",
+          "depth": 0,
+          "label": "1.",
+          "title": "Introductions",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [],
+          "order": 0
+        },
+        {
+          "itemId": "19116218",
+          "parentId": "0",
+          "depth": 0,
+          "label": "2.",
+          "title": "RAS Policy 425: Staff Development",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [],
+          "order": 1
+        },
+        {
+          "itemId": "19116221",
+          "parentId": "0",
+          "depth": 0,
+          "label": "3.",
+          "title": "RAS Policy 507: Corporal Punishment",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [],
+          "order": 2
+        },
+        {
+          "itemId": "19116223",
+          "parentId": "0",
+          "depth": 0,
+          "label": "4.",
+          "title": "RAS Policy 524: Internet, Technology and Cell",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [],
+          "order": 3
+        },
+        {
+          "itemId": "19116225",
+          "parentId": "0",
+          "depth": 0,
+          "label": "5.",
+          "title": "Other items",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [],
+          "order": 4
+        }
+      ],
+      "minutes": null,
+      "documentsIndexed": true
+    },
     {
       "meetingId": "773092",
       "title": "November 18, 2026 at 6:00 PM - Finance Advisory",
@@ -20,6 +99,983 @@
       "minutesUrl": null,
       "packetUrl": "https://meetings.boardbook.org/Public/DownloadAgenda/964?meeting=773092",
       "items": [],
+      "minutes": null,
+      "documentsIndexed": true
+    },
+    {
+      "meetingId": "777940",
+      "title": "November 16, 2026 at 7:30 PM - Study Session",
+      "name": "Study Session",
+      "date": "2026-11-16",
+      "time": "7:30 PM",
+      "meetingType": "Working",
+      "cancelled": false,
+      "notes": "School Board Study Session",
+      "location": "Education Service Center at FAIR Crystal, Theatre, 3915 Adair Avenue North, Crystal, MN 55422",
+      "body": "board",
+      "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/964?meeting=777940",
+      "minutesUrl": null,
+      "packetUrl": "https://meetings.boardbook.org/Public/DownloadAgenda/964?meeting=777940",
+      "items": [
+        {
+          "itemId": "19120074",
+          "parentId": "0",
+          "depth": 0,
+          "label": "1.",
+          "title": "Welcome",
+          "qualifier": "",
+          "presenter": "Dr. Greta Evans-Becker, School Board Chair",
+          "description": "",
+          "attachments": [],
+          "order": 0
+        },
+        {
+          "itemId": "19120075",
+          "parentId": "0",
+          "depth": 0,
+          "label": "2.",
+          "title": "Introductions",
+          "qualifier": "5 minutes",
+          "presenter": "",
+          "description": "",
+          "attachments": [],
+          "order": 1
+        },
+        {
+          "itemId": "19120076",
+          "parentId": "0",
+          "depth": 0,
+          "label": "3.",
+          "title": "Purpose and Agenda",
+          "qualifier": "5 minutes",
+          "presenter": "Dr. Teri Staloch, Superintendent",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14685978",
+              "name": "BoE 2026-27 Agenda and Working Document_11-16-26",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14685978",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14685978?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 2
+        },
+        {
+          "itemId": "19120077",
+          "parentId": "0",
+          "depth": 0,
+          "label": "4.",
+          "title": "District Governance and Policy",
+          "qualifier": "",
+          "presenter": "(None for this evening.)",
+          "description": "",
+          "attachments": [],
+          "order": 3
+        },
+        {
+          "itemId": "19120078",
+          "parentId": "0",
+          "depth": 0,
+          "label": "5.",
+          "title": "Operational Performance Oversight and Organizational Direction",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [],
+          "order": 4
+        },
+        {
+          "itemId": "19120149",
+          "parentId": "19120078",
+          "depth": 1,
+          "label": "5.A.",
+          "title": "Statutory Operating Debt (SOD)/Budget Reduction Options for 2027-28",
+          "qualifier": "45 minutes",
+          "presenter": "Dr. Bob McDowell, Assistant Superintendent\nKristen Hoheisel, Chief Financial Officer",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14685732",
+              "name": "Budget Reduction Discussion for 2027-28_11-16-26 SS",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14685732",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14685732?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 5
+        },
+        {
+          "itemId": "19120079",
+          "parentId": "0",
+          "depth": 0,
+          "label": "6.",
+          "title": "Board Governance",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [],
+          "order": 6
+        },
+        {
+          "itemId": "19120152",
+          "parentId": "19120079",
+          "depth": 1,
+          "label": "6.A.",
+          "title": "School Board Listening Time Procedures and Decorum",
+          "qualifier": "20 minutes",
+          "presenter": "ReNae Bowman, School Board Clerk\nAviva Hillenbrand, School Board Treasurer\nDr. Kenneth Wutoh, School Board Vice Chair",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14685986",
+              "name": "Listening Time Procedures and Decorum (draft)_11-16-26 SS",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14685986",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14685986?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 7
+        },
+        {
+          "itemId": "19120080",
+          "parentId": "0",
+          "depth": 0,
+          "label": "7.",
+          "title": "Superintendent Relations",
+          "qualifier": "",
+          "presenter": "(None for this evening.)",
+          "description": "",
+          "attachments": [],
+          "order": 8
+        },
+        {
+          "itemId": "19120081",
+          "parentId": "0",
+          "depth": 0,
+          "label": "8.",
+          "title": "Community Engagement",
+          "qualifier": "",
+          "presenter": "(None for this evening.)",
+          "description": "",
+          "attachments": [],
+          "order": 9
+        },
+        {
+          "itemId": "19120082",
+          "parentId": "0",
+          "depth": 0,
+          "label": "9.",
+          "title": "Information Items",
+          "qualifier": "",
+          "presenter": "(None for this evening.)",
+          "description": "",
+          "attachments": [],
+          "order": 10
+        },
+        {
+          "itemId": "19120083",
+          "parentId": "0",
+          "depth": 0,
+          "label": "10.",
+          "title": "Future Agenda Topics",
+          "qualifier": "",
+          "presenter": "(None for this evening.)",
+          "description": "",
+          "attachments": [],
+          "order": 11
+        },
+        {
+          "itemId": "19120084",
+          "parentId": "0",
+          "depth": 0,
+          "label": "11.",
+          "title": "Conclude the Session",
+          "qualifier": "",
+          "presenter": "Dr. Greta Evans-Becker, School Board Chair",
+          "description": "",
+          "attachments": [],
+          "order": 12
+        }
+      ],
+      "minutes": null,
+      "documentsIndexed": true
+    },
+    {
+      "meetingId": "777831",
+      "title": "November 16, 2026 at 6:00 PM - Business Meeting",
+      "name": "Business Meeting",
+      "date": "2026-11-16",
+      "time": "6:00 PM",
+      "meetingType": "Regular",
+      "cancelled": false,
+      "notes": "School Board Business Meeting\n\nThe School Board Study Session will begin 10 minutes after adjournment of the Business Meeting.",
+      "location": "Education Service Center at FAIR Crystal, Theatre, 3915 Adair Avenue North, Crystal, MN 55422",
+      "body": "board",
+      "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/964?meeting=777831",
+      "minutesUrl": null,
+      "packetUrl": "https://meetings.boardbook.org/Public/DownloadAgenda/964?meeting=777831",
+      "items": [
+        {
+          "itemId": "19117005",
+          "parentId": "0",
+          "depth": 0,
+          "label": "1.",
+          "title": "Welcome",
+          "qualifier": "",
+          "presenter": "Dr. Greta Evans-Becker, School Board Chair",
+          "description": "",
+          "attachments": [],
+          "order": 0
+        },
+        {
+          "itemId": "19117006",
+          "parentId": "0",
+          "depth": 0,
+          "label": "2.",
+          "title": "Call to Order/Land Acknowledgement",
+          "qualifier": "5 minutes",
+          "presenter": "Dr. Greta Evans-Becker, School Board Chair",
+          "description": "",
+          "attachments": [],
+          "order": 1
+        },
+        {
+          "itemId": "19117007",
+          "parentId": "19117006",
+          "depth": 1,
+          "label": "2.A.",
+          "title": "Land Acknowledgement",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14676370",
+              "name": "RAS Land Acknowledgement",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14676370",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14676370?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 2
+        },
+        {
+          "itemId": "19117008",
+          "parentId": "19117006",
+          "depth": 1,
+          "label": "2.B.",
+          "title": "Roll Call",
+          "qualifier": "",
+          "presenter": "ReNae Bowman, School Board Clerk",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14676406",
+              "name": "Call to Order - Roll Call - Business Meeting - November 16, 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14676406",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14676406?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 3
+        },
+        {
+          "itemId": "19117009",
+          "parentId": "0",
+          "depth": 0,
+          "label": "3.",
+          "title": "Approval of the Agenda",
+          "qualifier": "",
+          "presenter": "Dr. Greta Evans-Becker, School Board Chair",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14676422",
+              "name": "Approval of the Business Meeting Agenda - November 16, 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14676422",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14676422?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 4
+        },
+        {
+          "itemId": "19119012",
+          "parentId": "0",
+          "depth": 0,
+          "label": "4.",
+          "title": "Special Reports",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [],
+          "order": 5
+        },
+        {
+          "itemId": "19117231",
+          "parentId": "19119012",
+          "depth": 1,
+          "label": "4.A.",
+          "title": "Annual Comprehensive Financial Report (ACFR)",
+          "qualifier": "20 minutes",
+          "presenter": "Kristen Hoheisel, Chief Financial Officer\nTyler See, CPA/Manager from ABDO Solutions",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14679231",
+              "name": "Annual Comprehensive Financial Report - November 16, 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14679231",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14679231?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14684386",
+              "name": "2026 Audit Presentation",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14684386",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14684386?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14684390",
+              "name": "2026 DRAFT Annual Comprehensive Financial Report",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14684390",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14684390?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14684394",
+              "name": "2026 DRAFT Single Audit Report",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14684394",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14684394?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14684400",
+              "name": "2026 DRAFT Executive Governance Summary",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14684400",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14684400?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 6
+        },
+        {
+          "itemId": "19117463",
+          "parentId": "19119012",
+          "depth": 1,
+          "label": "4.B.",
+          "title": "2025-26 Annual Review: Comprehensive Achievement and Civic Readiness (CACR) and Achievement and Integration (A&I), and Public Forum (30 minutes) of Learning Analytics and Impact",
+          "qualifier": "",
+          "presenter": "Becky Brodeur, Executive Director of Academics, Student Success, and Achievement\nBeth Tepper, Director of Educational Equity\nMaria Roberts, Director of Teaching and LearningTony Patterson, Assistant Director of Educational Equity\nErica Ahlgren, Assistant Director",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14679172",
+              "name": "CACR - A and I Annual Report and Public Forum - November 16, 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14679172",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14679172?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14684160",
+              "name": "2025-26 Annual Report - CACR and A and I - 11-16-26",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14684160",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14684160?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 7
+        },
+        {
+          "itemId": "19117011",
+          "parentId": "0",
+          "depth": 0,
+          "label": "5.",
+          "title": "Consent Agenda Items for Board Approval",
+          "qualifier": "",
+          "presenter": "",
+          "description": "Consent Agenda items are considered to be routine in nature and will be enacted by one motion. There will be no separate discussion of these items unless a Board member so requests, in which event the item will be removed as a Consent Agenda item and addressed. Consent Agenda items are as follows:",
+          "attachments": [
+            {
+              "fileId": "14678809",
+              "name": "Action - Consent Agenda - November 16, 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14678809",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14678809?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 8
+        },
+        {
+          "itemId": "19117012",
+          "parentId": "19117011",
+          "depth": 1,
+          "label": "5.A.",
+          "title": "Administrative",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [],
+          "order": 9
+        },
+        {
+          "itemId": "19117196",
+          "parentId": "19117012",
+          "depth": 2,
+          "label": "5.A.1.",
+          "title": "Monthly Professional Development Report",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14679641",
+              "name": "Monthly PD Report_November 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14679641",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14679641?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 10
+        },
+        {
+          "itemId": "19117013",
+          "parentId": "19117012",
+          "depth": 2,
+          "label": "5.A.2.",
+          "title": "Meeting Minutes",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14686749",
+              "name": "November 2, 2026 - Business Meeting Minutes (draft)",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14686749",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14686749?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14686788",
+              "name": "November 10, 2026_Special Business Meeting Minutes (draft)",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14686788",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14686788?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 11
+        },
+        {
+          "itemId": "19117014",
+          "parentId": "19117011",
+          "depth": 1,
+          "label": "5.B.",
+          "title": "Financial Reports",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [],
+          "order": 12
+        },
+        {
+          "itemId": "19117015",
+          "parentId": "19117014",
+          "depth": 2,
+          "label": "5.B.1.",
+          "title": "Bi-Monthly Disbursement Report for November 17, 2026",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14685459",
+              "name": "Disbursements for November 17, 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14685459",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14685459?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 13
+        },
+        {
+          "itemId": "19117204",
+          "parentId": "19117014",
+          "depth": 2,
+          "label": "5.B.2.",
+          "title": "Business Office Monthly Contract Report",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14684464",
+              "name": "Business Office Monthly Contract Report_November 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14684464",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14684464?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 14
+        },
+        {
+          "itemId": "19117205",
+          "parentId": "19117014",
+          "depth": 2,
+          "label": "5.B.3.",
+          "title": "Community Education Monthly Contract Report",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14685470",
+              "name": "Community Ed Monthly Contract Report_11-16-26",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14685470",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14685470?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 15
+        },
+        {
+          "itemId": "19117215",
+          "parentId": "19117014",
+          "depth": 2,
+          "label": "5.B.4.",
+          "title": "Disbursements for October 2026",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14685461",
+              "name": "October 2026 Disbursements",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14685461",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14685461?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 16
+        },
+        {
+          "itemId": "19117219",
+          "parentId": "19117014",
+          "depth": 2,
+          "label": "5.B.5.",
+          "title": "Monthly Budget to Actual Report",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14689844",
+              "name": "Monthly Budget to Actual Report_October 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14689844",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14689844?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 17
+        },
+        {
+          "itemId": "19117016",
+          "parentId": "19117011",
+          "depth": 1,
+          "label": "5.C.",
+          "title": "Personnel Reports",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [],
+          "order": 18
+        },
+        {
+          "itemId": "19117017",
+          "parentId": "19117016",
+          "depth": 2,
+          "label": "5.C.1.",
+          "title": "Licensed Staff Personnel Report",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14684609",
+              "name": "Licensed Staff Personnel Report_11-16-26",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14684609",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14684609?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 19
+        },
+        {
+          "itemId": "19117018",
+          "parentId": "19117016",
+          "depth": 2,
+          "label": "5.C.2.",
+          "title": "Non-Licensed Staff Personnel Report",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14676442",
+              "name": "Non-Licensed Staff Personnel Report_11-16-26",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14676442",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14676442?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 20
+        },
+        {
+          "itemId": "19117019",
+          "parentId": "0",
+          "depth": 0,
+          "label": "6.",
+          "title": "Unfinished Business",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [],
+          "order": 21
+        },
+        {
+          "itemId": "19117224",
+          "parentId": "19117019",
+          "depth": 1,
+          "label": "6.A.",
+          "title": "Action: Review and Approval of Updated District 281 Long Term Facilities Maintenance (LTFM)",
+          "qualifier": "20 minutes, Roll Call Vote",
+          "presenter": "Kristen Hoheisel, Chief Financial Officer\nMichael Hart, VP Managing Director from PMA Securities",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14679622",
+              "name": "Action - Review and Approval of Updated District 281 LTFM Plan - November 16, 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14679622",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14679622?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14684283",
+              "name": "Memo - Revised FY2028 LTFM Plan - 11-16-26",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14684283",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14684283?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14684288",
+              "name": "PMA Securities_Robbinsdale LTFM presentation_11-16-2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14684288",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14684288?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14684319",
+              "name": "Revised ISD 281 FY 2028 LTFM Ten-Year Expenditures_11-16-26",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14684319",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14684319?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14684323",
+              "name": "FY28 LTFM RAS ISD No. 281_MDE Statement of Assurances_11-16-2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14684323",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14684323?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 22
+        },
+        {
+          "itemId": "19117020",
+          "parentId": "0",
+          "depth": 0,
+          "label": "7.",
+          "title": "New Business",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [],
+          "order": 23
+        },
+        {
+          "itemId": "19117584",
+          "parentId": "19117020",
+          "depth": 1,
+          "label": "7.A.",
+          "title": "Action: Resolution Accepting Donations",
+          "qualifier": "5 minutes, Roll Call Vote",
+          "presenter": "Kristen Hoheisel, Chief Financial Officer",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14684519",
+              "name": "Action - Resolution Accepting Donations - November 16, 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14684519",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14684519?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14684520",
+              "name": "November 16, 2026 - Resolution Accepting Donations",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14684520",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14684520?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 24
+        },
+        {
+          "itemId": "19117021",
+          "parentId": "0",
+          "depth": 0,
+          "label": "8.",
+          "title": "Policy",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [],
+          "order": 25
+        },
+        {
+          "itemId": "19117646",
+          "parentId": "19117021",
+          "depth": 1,
+          "label": "8.A.",
+          "title": "Committee Report",
+          "qualifier": "",
+          "presenter": "(None for this evening.)",
+          "description": "",
+          "attachments": [],
+          "order": 26
+        },
+        {
+          "itemId": "19117743",
+          "parentId": "19117021",
+          "depth": 1,
+          "label": "8.B.",
+          "title": "Second Read (Action) Policies (5 minutes, Voice Vote) Three Year Cycle: 417 Policy - Chemical Use and Abuse 419 Policy - Tobacco-Free Environment; Posession and Use of Tobacco, Tobacco-Related Devices, and Electronic Delivery Devices 424 Policy - License Status",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14679707",
+              "name": "Second Read-Action - Policies - November 16, 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14679707",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14679707?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 27
+        },
+        {
+          "itemId": "19117748",
+          "parentId": "19117021",
+          "depth": 1,
+          "label": "8.C.",
+          "title": "First Read Policies",
+          "qualifier": "",
+          "presenter": "(None for this evening.)",
+          "description": "",
+          "attachments": [],
+          "order": 28
+        },
+        {
+          "itemId": "19117022",
+          "parentId": "0",
+          "depth": 0,
+          "label": "9.",
+          "title": "Administrative Reports",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14679727",
+              "name": "Administrative Reports - November 16, 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14679727",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14679727?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 29
+        },
+        {
+          "itemId": "19117749",
+          "parentId": "19117022",
+          "depth": 1,
+          "label": "9.A.",
+          "title": "Superintendent's Report",
+          "qualifier": "5 minutes",
+          "presenter": "Dr. Teri Staloch, Superintendent",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14679735",
+              "name": "Superintendent's Report - November 16, 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14679735",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14679735?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 30
+        },
+        {
+          "itemId": "19118255",
+          "parentId": "19117022",
+          "depth": 1,
+          "label": "9.B.",
+          "title": "Cardiac Emergency Response Plan",
+          "qualifier": "5 minutes",
+          "presenter": "Hayley Heidelberg, Director of Risk Management",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14679828",
+              "name": "Cardiac Emergency Response Plan - November 16, 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14679828",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14679828?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14684108",
+              "name": "2026-2027 Rdale Cardiac Emergency Response Plan - Initial School Board Review",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14684108",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14684108?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14684111",
+              "name": "MDE CERP FAQ 2025",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14684111",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14684111?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 31
+        },
+        {
+          "itemId": "19118279",
+          "parentId": "19117022",
+          "depth": 1,
+          "label": "9.C.",
+          "title": "Lead in Water (LIW) and Indoor Air Quality (IAQ) Management Plans for Review",
+          "qualifier": "10 minutes",
+          "presenter": "Hayley Heidelberg, Director of Risk Management",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14685508",
+              "name": "LIW and IAQ Management Plans for Review - November 16, 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14685508",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14685508?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14685519",
+              "name": "LIW Plan Review for School Board",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14685519",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14685519?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14685524",
+              "name": "IAQ Plan Review for School Board",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14685524",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14685524?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 32
+        },
+        {
+          "itemId": "19117024",
+          "parentId": "0",
+          "depth": 0,
+          "label": "10.",
+          "title": "Future Events",
+          "qualifier": "",
+          "presenter": "",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14680001",
+              "name": "Future Events - November 16, 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14680001",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14680001?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 33
+        },
+        {
+          "itemId": "19117025",
+          "parentId": "0",
+          "depth": 0,
+          "label": "11.",
+          "title": "Adjourn the Meeting",
+          "qualifier": "",
+          "presenter": "Dr. Greta Evans-Becker, School Board Chair",
+          "description": "",
+          "attachments": [
+            {
+              "fileId": "14680026",
+              "name": "Adjourn the Meeting - November 16, 2026",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14680026",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14680026?org=964",
+              "indexed": true
+            }
+          ],
+          "order": 34
+        }
+      ],
       "minutes": null,
       "documentsIndexed": true
     },
@@ -49,8 +1105,8 @@
       "time": "6:00 PM",
       "meetingType": "Regular",
       "cancelled": false,
-      "notes": "School Board Special Business Meeting: Canvassing Election Results\n\nThis is our first meeting at the Education Service Center at FAIR Crystal - meetings will occur in the auditorium.\n\nPlease note: Dr. Greta Evans-Becker, School Board Chair, will be attending remotely.",
-      "location": "Education Service Center at FAIR Crystal, Auditorium, 3915 Adair Avenue North, Crystal, MN 55422",
+      "notes": "School Board Special Business Meeting: Canvassing Election Results\n\nThis is our first meeting at the Education Service Center at FAIR Crystal - meetings will occur in the theatre.\n\nPlease note: Dr. Greta Evans-Becker, School Board Chair, will be attending remotely.",
+      "location": "Education Service Center at FAIR Crystal, Theatre, 3915 Adair Avenue North, Crystal, MN 55422",
       "body": "board",
       "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/964?meeting=775540",
       "minutesUrl": null,
@@ -160,17 +1216,41 @@
           "parentId": "19049121",
           "depth": 1,
           "label": "4.A.",
-          "title": "Action: Approve the Resolution Canvassing the November 3, 2026 Election Results",
+          "title": "Action: Approve the Resolutions Canvassing the November 3, 2026 Election Results",
           "qualifier": "Roll Call Vote",
           "presenter": "Molly Olson, District Election Clerk",
           "description": "",
           "attachments": [
             {
-              "fileId": "14644637",
-              "name": "Action - Approve the Resolution Canvassing November 3, 2026 Election Results - November 10, 2026",
+              "fileId": "14663400",
+              "name": "Action - Approve the Resolutions Canvassing November 3, 2026 Election Results - November 10, 2026",
               "kind": "pdf",
-              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14644637",
-              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14644637?org=964",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14663400",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14663400?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14663056",
+              "name": "ISD 281 Robbinsdale Abstract 2026 State General Election",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14663056",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14663056?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14663058",
+              "name": "Resolution Canvassing Returns of Votes of School District General Election_11-10-26",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14663058",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14663058?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14663060",
+              "name": "Robbinsdale ISD 281 2026 Bldg Bonds Resolution Canvassing Votes_11-10-26",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14663060",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14663060?org=964",
               "indexed": true
             }
           ],
@@ -193,6 +1273,22 @@
               "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14644705",
               "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14644705?org=964",
               "indexed": true
+            },
+            {
+              "fileId": "14663075",
+              "name": "Resolution Authorizing Issuance of Certificates of Election_11-10-26",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14663075",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14663075?org=964",
+              "indexed": true
+            },
+            {
+              "fileId": "14663082",
+              "name": "Certificates of Election_11-10-26",
+              "kind": "pdf",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14663082",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14663082?org=964",
+              "indexed": true
             }
           ],
           "order": 7
@@ -208,11 +1304,11 @@
           "description": "",
           "attachments": [
             {
-              "fileId": "14647017",
+              "fileId": "14663902",
               "name": "Adjourn the Special Business Meeting - November 10, 2026",
               "kind": "pdf",
-              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14647017",
-              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14647017?org=964",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14663902",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14663902?org=964",
               "indexed": true
             }
           ],
@@ -453,19 +1549,19 @@
           "description": "",
           "attachments": [
             {
-              "fileId": "14614033",
-              "name": "October 19, 2026 - Business Meeting Minutes (draft)",
+              "fileId": "14687628",
+              "name": "October 19, 2026 Business Meeting Minutes_Approved 11-2-26",
               "kind": "pdf",
-              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14614033",
-              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14614033?org=964",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14687628",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14687628?org=964",
               "indexed": true
             },
             {
-              "fileId": "14614036",
-              "name": "October 19, 2026 - Study Session Summary Minutes (draft)",
+              "fileId": "14687635",
+              "name": "October 19, 2026 Study Session Summary Minutes_Reviewed 11-2-26",
               "kind": "pdf",
-              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14614036",
-              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14614036?org=964",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14687635",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14687635?org=964",
               "indexed": true
             }
           ],
@@ -638,11 +1734,11 @@
               "indexed": true
             },
             {
-              "fileId": "14615236",
-              "name": "Application for Coop Sponsorship_AHS-CHS Dance, Jazz and Kick",
+              "fileId": "14687664",
+              "name": "RAS 281_Application for Coop. Sponsorship_Dance, Jazz and Kick",
               "kind": "pdf",
-              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14615236",
-              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14615236?org=964",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14687664",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14687664?org=964",
               "indexed": true
             }
           ],
@@ -667,11 +1763,11 @@
               "indexed": true
             },
             {
-              "fileId": "14611322",
-              "name": "November 2, 2026 - Resolution Accepting Donations",
+              "fileId": "14687681",
+              "name": "Resolution Accepting Donations_Approved 11-2-26",
               "kind": "pdf",
-              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14611322",
-              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14611322?org=964",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14687681",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14687681?org=964",
               "indexed": true
             }
           ],
@@ -904,7 +2000,7 @@
       "location": "Education Service Center, Boardroom, 4148 Winnetka Ave N, New Hope, MN 55427",
       "body": "board",
       "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/964?meeting=774176",
-      "minutesUrl": null,
+      "minutesUrl": "https://meetings.boardbook.org/Public/Minutes/964?meeting=774176",
       "packetUrl": "https://meetings.boardbook.org/Public/DownloadAgenda/964?meeting=774176",
       "items": [
         {
@@ -937,7 +2033,13 @@
           "order": 0
         }
       ],
-      "minutes": null,
+      "minutes": {
+        "kind": "html",
+        "title": "Minutes",
+        "url": "https://meetings.boardbook.org/Public/Minutes/964?meeting=774176",
+        "fileId": null,
+        "textKey": "minutes-774176"
+      },
       "documentsIndexed": true
     },
     {
@@ -1206,7 +2308,7 @@
       "location": "Education Service Center, Boardroom, 4148 Winnetka Ave N, New Hope, MN 55427",
       "body": "board",
       "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/964?meeting=770604",
-      "minutesUrl": null,
+      "minutesUrl": "https://meetings.boardbook.org/Public/Minutes/964?meeting=770604",
       "packetUrl": "https://meetings.boardbook.org/Public/DownloadAgenda/964?meeting=770604",
       "items": [
         {
@@ -1372,7 +2474,13 @@
           "order": 11
         }
       ],
-      "minutes": null,
+      "minutes": {
+        "kind": "pdf",
+        "title": "October 19, 2026 at 6:30 PM - Study Session",
+        "url": "https://meetings.boardbook.org/Public/Minutes/964?meeting=770604",
+        "fileId": "14687620",
+        "textKey": "14687620"
+      },
       "documentsIndexed": true
     },
     {
@@ -1387,7 +2495,7 @@
       "location": "Education Service Center, Boardroom, 4148 Winnetka Ave N, New Hope, MN 55427",
       "body": "board",
       "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/964?meeting=770603",
-      "minutesUrl": null,
+      "minutesUrl": "https://meetings.boardbook.org/Public/Minutes/964?meeting=770603",
       "packetUrl": "https://meetings.boardbook.org/Public/DownloadAgenda/964?meeting=770603",
       "items": [
         {
@@ -1563,11 +2671,11 @@
           "description": "",
           "attachments": [
             {
-              "fileId": "14540644",
-              "name": "October 5, 2026 - Business Meeting Minutes (draft)",
+              "fileId": "14687584",
+              "name": "October 5, 2026 Business Meeting minutes_Approved 10-19-26",
               "kind": "pdf",
-              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14540644",
-              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14540644?org=964",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14687584",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14687584?org=964",
               "indexed": true
             }
           ],
@@ -1882,11 +2990,11 @@
               "indexed": true
             },
             {
-              "fileId": "14563471",
-              "name": "Resolution Accepting Donations_10-19-26",
+              "fileId": "14687599",
+              "name": "Resolution Accepting Donations_Approved 10-5-26",
               "kind": "pdf",
-              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14563471",
-              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14563471?org=964",
+              "viewerUrl": "https://meetings.boardbook.org/Documents/FileViewerOrPublic/964?file=14687599",
+              "pdfUrl": "https://meetings.boardbook.org/Documents/DownloadPDF/14687599?org=964",
               "indexed": true
             }
           ],
@@ -1997,7 +3105,13 @@
           "order": 29
         }
       ],
-      "minutes": null,
+      "minutes": {
+        "kind": "pdf",
+        "title": "October 19, 2026 at 6:00 PM - Business Meeting",
+        "url": "https://meetings.boardbook.org/Public/Minutes/964?meeting=770603",
+        "fileId": "14687607",
+        "textKey": "14687607"
+      },
       "documentsIndexed": true
     },
     {
@@ -2118,7 +3232,7 @@
       "location": "Education Service Center, Boardroom, 4148 Winnetka Ave N, New Hope, MN 55427",
       "body": "board",
       "agendaUrl": "https://meetings.boardbook.org/Public/Agenda/964?meeting=768354",
-      "minutesUrl": null,
+      "minutesUrl": "https://meetings.boardbook.org/Public/Minutes/964?meeting=768354",
       "packetUrl": "https://meetings.boardbook.org/Public/DownloadAgenda/964?meeting=768354",
       "items": [
         {
@@ -2668,7 +3782,13 @@
           "order": 27
         }
       ],
-      "minutes": null,
+      "minutes": {
+        "kind": "pdf",
+        "title": "October 5, 2026 at 7:00 PM - Business Meeting",
+        "url": "https://meetings.boardbook.org/Public/Minutes/964?meeting=768354",
+        "fileId": "14687557",
+        "textKey": "14687557"
+      },
       "documentsIndexed": true
     },
     {
@@ -7273,7 +8393,7 @@
       ],
       "minutes": {
         "kind": "pdf",
-        "title": "July 9, 2026 at 7:00 PM - Postponed from July 6, 2026 - Business Meeting",
+        "title": "Minutes",
         "url": "https://meetings.boardbook.org/Public/Minutes/964?meeting=752767",
         "fileId": "4448304",
         "textKey": "4448304"
